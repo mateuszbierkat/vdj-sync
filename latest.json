@@ -1,6 +1,6 @@
 {
-  "version": "1.9.4",
-  "downloadURL": "https://github.com/mateuszbierkat/vdj-sync/releases/download/v1.9.4/VDJ-Sync-macOS-1.9.4.zip",
-  "sha256": "dbe333355b8d57dafd92a17041a015f33240535fed2f2933b9416ccc2fe0348b",
-  "notes": "Nowa ikona w stylu macOS — zaokrąglony kafelek, tej samej wielkości co inne ikony w Docku."
+  "version": "1.9.5",
+  "downloadURL": "https://github.com/mateuszbierkat/vdj-sync/releases/download/v1.9.5/VDJ-Sync-macOS-1.9.5.zip",
+  "sha256": "28528bf51d6ed732a4aa35549af951620c01ab0d2776dd8e80a1a7ea3c744954",
+  "notes": "Strzałka „Przewiń na dół” w dzienniku — pojawia się po przewinięciu listy zmian do góry."
 }
