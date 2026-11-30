@@ -8,9 +8,9 @@ Aplikacja na macOS do przenoszenia biblioteki VirtualDJ między dwoma Macami prz
 
 ## Co robi program?
 
-- Pozwala wybrać dysk zewnętrzny oraz jeden główny folder muzyki.
+- Pozwala wybrać dysk zewnętrzny oraz kilka lokalizacji muzyki — sam wykrywa je na podstawie bazy i playlist VirtualDJ.
 - Synchronizuje muzykę, bazę VirtualDJ, playlisty i ustawienia.
-- Odtwarza położenie folderu na koncie MacBooka Backup i dopasowuje odwołania VirtualDJ przy różnych nazwach kont.
+- Odtwarza położenie plików na koncie MacBooka Backup i dopasowuje odwołania VirtualDJ przy różnych nazwach kont.
 - Przenosi mapowania kontrolerów i klawiatury oraz definicje urządzeń i pady.
 - Pokazuje podgląd zmian przed synchronizacją, postęp operacji i wynik weryfikacji.
 - Po zakończeniu podaje liczbę nowych, zmienionych i przeniesionych do Kosza plików.
@@ -32,25 +32,30 @@ Paczka zawiera aplikację dla procesorów **Apple Silicon i Intel**. Do pobrania
 
 Do automatycznej instalacji aktualizacji potrzebny jest zapis w folderze aplikacji. Jeśli folder systemowy jest niezapisywalny, umieść aplikację w folderze `~/Applications` swojego użytkownika.
 
-## Wybór folderu muzyki — od wersji 1.5.0
+## Lokalizacje muzyki — od wersji 1.8.0
 
-Na MacBooku Main wskaż dysk przyciskiem **Wybierz…** oraz główny folder muzyki przyciskiem **Wybierz folder…**.
+Muzyka może leżeć w kilku miejscach. Na MacBooku Main program sam sprawdza bazę i playlisty VirtualDJ i proponuje lokalizacje (przycisk **Wykryj z VirtualDJ**). Lokalizacje można też dodawać (**Dodaj folder…**) i usuwać (**−**). Przycisk **Pliki…** pokazuje, co zostanie skopiowane z danej lokalizacji.
 
-Wybierz osobny folder wewnątrz swojego katalogu użytkownika, np. **Muzyka/Biblioteka DJ**. Nie wybieraj całego katalogu użytkownika ani całego systemowego folderu Muzyka, Dokumenty lub Pobrane. W tym wydaniu foldery poza katalogiem użytkownika i dowiązania symboliczne nie są obsługiwane.
+Każda lokalizacja ma jeden z dwóch trybów:
 
-Po eksporcie dysk przechowuje lokalizację biblioteki. MacBook Backup odczytuje ją automatycznie: folder **Muzyka/Biblioteka DJ** na MacBooku Main trafi do **Muzyka/Biblioteka DJ** na koncie użytkownika MacBooka Backup. Konta mogą mieć różne nazwy. Program dopasowuje odwołania w bazie, playlistach i tekstowych ustawieniach VirtualDJ, a sam eksport pozostaje w postaci źródłowej.
+- **Cały folder** — kopiowane jest wszystko, co leży w folderze, także utwory jeszcze niedodane do VirtualDJ. Dobre dla uporządkowanej biblioteki, np. **Muzyka/Biblioteka DJ**.
+- **Tylko pliki dodane do VDJ** — kopiowane są wyłącznie pliki muzyczne i wideo z bazy oraz playlist VirtualDJ. Dla Pobranych, Biurka i Dokumentów dostępny jest tylko ten tryb, żeby nie kopiować instalatorów, dokumentów i innych plików.
 
-Na MacBooku Backup wybierz dysk i sprawdź wyświetlony **Folder muzyki na tym Macu**. Jeśli eksport został wykonany po otwarciu programu, kliknij **Odczytaj dysk**.
+Każdy plik trafia na MacBook Backup w to samo miejsce względem katalogu użytkownika, np. **Pobrane/utwór.mp3** → **Pobrane/utwór.mp3**. Konta mogą mieć różne nazwy. Program dopasowuje odwołania w bazie, playlistach i tekstowych ustawieniach VirtualDJ, a sam eksport pozostaje w postaci źródłowej.
 
-Kopiowane są pliki wewnątrz wybranego folderu. Utwory znajdujące się poza nim nie zostaną przeniesione. Zmiana głównego folderu na inną lokalizację nie usuwa automatycznie poprzedniego folderu muzyki na MacBooku Backup.
+W lokalizacjach „Cały folder” MacBook Backup jest pełną kopią — nadmiarowe pliki trafiają do Kosza. W lokalizacjach „Tylko pliki dodane do VDJ” do Kosza trafiają wyłącznie pliki, które VDJ Sync wcześniej sam tam skopiował. Inne pliki na MacBooku Backup, np. w Pobranych, nie są ruszane.
 
-**Przed kolejnym eksportem zaktualizuj oba Maci do najnowszej wersji.** Starsze wersje nie obsługują nowego formatu eksportu. Dotychczasowego dysku nie trzeba ponownie przypisywać. Niezmieniona muzyka na nim pozostaje i nie jest przesyłana od początku.
+Podgląd zmian ostrzega o utworach z VirtualDJ na innych dyskach (nie są przenoszone), poza wybranymi lokalizacjami oraz o wpisach w bazie wskazujących nieistniejące pliki. Foldery poza katalogiem użytkownika i dowiązania symboliczne nie są obsługiwane.
+
+Na MacBooku Backup wybierz dysk i sprawdź wyświetlone **Lokalizacje muzyki na tym Macu**. Jeśli eksport został wykonany po otwarciu programu, kliknij **Odczytaj dysk**.
+
+**Przed kolejnym eksportem zaktualizuj oba Maci do najnowszej wersji.** Starsze wersje nie obsługują nowego formatu eksportu. Dotychczasowego dysku nie trzeba ponownie przypisywać. Przy pierwszym podglądzie na MacBooku Main dysk zostaje przestawiony na nowy układ samą zmianą nazw — niezmieniona muzyka nie jest przesyłana od początku.
 
 ## Pierwsza konfiguracja dysku
 
 1. Zamknij VirtualDJ przez **⌘Q**.
 2. Podłącz dysk zewnętrzny do MacBooka Main.
-3. W VDJ Sync wybierz **MacBook Main**, wskaż dysk i główny folder muzyki.
+3. W VDJ Sync wybierz **MacBook Main**, wskaż dysk i sprawdź listę lokalizacji muzyki.
 4. Użyj **Przypisz nowy dysk…** tylko przy pierwszej konfiguracji nowego dysku.
 5. Wykonaj **Podgląd zmian**, sprawdź listę, a następnie wybierz **Synchronizuj**.
 
@@ -61,14 +66,14 @@ Dysk zostaje przypisany do komputera źródłowego. Ten sam dysk wykorzystuje si
 ### Na MacBooku Main
 
 1. Zamknij VirtualDJ przez **⌘Q** i podłącz przypisany dysk.
-2. Wybierz **MacBook Main** i sprawdź wybrany folder muzyki.
-3. Kliknij **Podgląd zmian**, a po sprawdzeniu listy **Synchronizuj**.
+2. Wybierz **MacBook Main** i sprawdź listę lokalizacji muzyki.
+3. Kliknij **Podgląd zmian**, sprawdź listę i ostrzeżenia, a potem **Synchronizuj**.
 4. Poczekaj na komunikat o gotowym eksporcie i wysuń dysk.
 
 ### Na MacBooku Backup
 
 1. Zamknij VirtualDJ przez **⌘Q** i podłącz dysk z gotowym eksportem.
-2. Wybierz **MacBook Backup**, wskaż dysk i sprawdź automatycznie odczytany folder docelowy.
+2. Wybierz **MacBook Backup**, wskaż dysk i sprawdź automatycznie odczytane lokalizacje.
 3. Kliknij **Podgląd zmian**, a następnie **Synchronizuj**.
 4. Po komunikacie o gotowym imporcie możesz uruchomić VirtualDJ.
 
