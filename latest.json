@@ -1,6 +1,6 @@
 {
-  "version": "1.8.0",
-  "downloadURL": "https://github.com/mateuszbierkat/vdj-sync/releases/download/v1.8.0/VDJ-Sync-macOS-1.8.0.zip",
-  "sha256": "9aab513e3964390e76875a0f055414bac56f89d8195c30dc6ea65ade88b28fb8",
-  "notes": "Kilka lokalizacji muzyki wykrywanych z VirtualDJ, tryby „Cały folder” i „Tylko pliki dodane do VDJ”, lista plików do skopiowania. Zaktualizuj oba Maci — pierwszy podgląd na MacBooku Main przestawi dysk na nowy układ bez ponownego kopiowania muzyki."
+  "version": "1.9.0",
+  "downloadURL": "https://github.com/mateuszbierkat/vdj-sync/releases/download/v1.9.0/VDJ-Sync-macOS-1.9.0.zip",
+  "sha256": "89b61c1b999070816d0bebf04692749e3b2b7be31aa2aacd0833c1043c58d6aa",
+  "notes": "Szybki podgląd zmian (sekundy zamiast minut), sprawdzanie wolnego miejsca, podsumowanie podglądu i powiadomienie po zakończeniu. Zaktualizuj oba Maci."
 }
