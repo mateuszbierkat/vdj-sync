@@ -43,7 +43,7 @@ Na B wybierz dysk i sprawdź wyświetlony **Folder muzyki na tym Macu**. Jeśli 
 
 Kopiowane są pliki wewnątrz wybranego folderu. Utwory znajdujące się poza nim nie zostaną przeniesione. Zmiana głównego folderu na inną lokalizację nie usuwa automatycznie poprzedniego folderu muzyki na B.
 
-**Przed kolejnym eksportem zaktualizuj oba Maci do 1.5.0.** Starsze wersje nie obsługują nowego formatu eksportu. Dotychczasowego dysku nie trzeba ponownie przypisywać. Niezmieniona muzyka na nim pozostaje i nie jest przesyłana od początku.
+**Przed kolejnym eksportem zaktualizuj oba Maci do najnowszej wersji.** Starsze wersje nie obsługują nowego formatu eksportu. Dotychczasowego dysku nie trzeba ponownie przypisywać. Niezmieniona muzyka na nim pozostaje i nie jest przesyłana od początku.
 
 ## Pierwsza konfiguracja dysku
 
