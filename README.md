@@ -50,7 +50,7 @@ Podgląd zmian ostrzega o utworach z VirtualDJ na innych dyskach (nie są przeno
 
 Na MacBooku Backup wybierz dysk i sprawdź wyświetlone **Lokalizacje muzyki na tym Macu**. Jeśli eksport został wykonany po otwarciu programu, kliknij **Odczytaj dysk**.
 
-**Przed kolejnym eksportem zaktualizuj oba Maci do najnowszej wersji.** Starsze wersje nie obsługują nowego formatu eksportu. Dotychczasowego dysku nie trzeba ponownie przypisywać. Przy pierwszym podglądzie na MacBooku Main dysk zostaje przestawiony na nowy układ samą zmianą nazw — niezmieniona muzyka nie jest przesyłana od początku.
+**Przed kolejnym eksportem zaktualizuj program na obu komputerach do najnowszej wersji.** Starsze wersje nie obsługują nowego formatu eksportu. Dotychczasowego dysku nie trzeba ponownie przypisywać. Przy pierwszym podglądzie na MacBooku Main dysk zostaje przestawiony na nowy układ samą zmianą nazw — niezmieniona muzyka nie jest przesyłana od początku.
 
 ## Pierwsza konfiguracja dysku
 
