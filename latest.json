@@ -1,6 +1,6 @@
 {
-  "version": "1.7.0",
-  "downloadURL": "https://github.com/mateuszbierkat/vdj-sync/releases/download/v1.7.0/VDJ-Sync-macOS-1.7.0.zip",
-  "sha256": "1d734c46b7b068b216fb7dd96f5763d49594dbfa6521f5f6b61aac35bd9a2c6e",
-  "notes": "Nowe nazwy: MacBook Main i MacBook Backup. Mac nie zasypia podczas podglądu i synchronizacji. Po aktualizacji macOS może zapytać o zgodę na sterowanie Finderem — zezwól. Zaktualizuj oba Maci."
+  "version": "1.8.0",
+  "downloadURL": "https://github.com/mateuszbierkat/vdj-sync/releases/download/v1.8.0/VDJ-Sync-macOS-1.8.0.zip",
+  "sha256": "9aab513e3964390e76875a0f055414bac56f89d8195c30dc6ea65ade88b28fb8",
+  "notes": "Kilka lokalizacji muzyki wykrywanych z VirtualDJ, tryby „Cały folder” i „Tylko pliki dodane do VDJ”, lista plików do skopiowania. Zaktualizuj oba Maci — pierwszy podgląd na MacBooku Main przestawi dysk na nowy układ bez ponownego kopiowania muzyki."
 }
