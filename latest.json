@@ -1,6 +1,6 @@
 {
-  "version": "1.9.0",
-  "downloadURL": "https://github.com/mateuszbierkat/vdj-sync/releases/download/v1.9.0/VDJ-Sync-macOS-1.9.0.zip",
-  "sha256": "89b61c1b999070816d0bebf04692749e3b2b7be31aa2aacd0833c1043c58d6aa",
-  "notes": "Szybki podgląd zmian (sekundy zamiast minut), sprawdzanie wolnego miejsca, podsumowanie podglądu i powiadomienie po zakończeniu. Zaktualizuj oba Maci."
+  "version": "1.9.1",
+  "downloadURL": "https://github.com/mateuszbierkat/vdj-sync/releases/download/v1.9.1/VDJ-Sync-macOS-1.9.1.zip",
+  "sha256": "94eb4643b4264a63aa223ef9a82ada39086e8eabca586a092a2416d252213e32",
+  "notes": "Przycisk Wysuń przy pendrivie — bezpieczne wysunięcie dysku z poziomu programu."
 }
