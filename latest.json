@@ -1,6 +1,6 @@
 {
-  "version": "1.9.1",
-  "downloadURL": "https://github.com/mateuszbierkat/vdj-sync/releases/download/v1.9.1/VDJ-Sync-macOS-1.9.1.zip",
-  "sha256": "94eb4643b4264a63aa223ef9a82ada39086e8eabca586a092a2416d252213e32",
-  "notes": "Przycisk Wysuń przy pendrivie — bezpieczne wysunięcie dysku z poziomu programu."
+  "version": "1.9.2",
+  "downloadURL": "https://github.com/mateuszbierkat/vdj-sync/releases/download/v1.9.2/VDJ-Sync-macOS-1.9.2.zip",
+  "sha256": "a9f12a9e31c742ccc0dfc233e54b474b91c913e0f6acbb62f84b419c90bc0b47",
+  "notes": "Zgody na dostęp do folderów zostają po aktualizacji (przy przejściu na 1.9.2 trzeba ich udzielić ostatni raz). Pendrive po wysunięciu jest oznaczony jako „Niepodłączony”."
 }
