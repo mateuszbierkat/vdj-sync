@@ -1,6 +1,6 @@
 {
-  "version": "1.9.3",
-  "downloadURL": "https://github.com/mateuszbierkat/vdj-sync/releases/download/v1.9.3/VDJ-Sync-macOS-1.9.3.zip",
-  "sha256": "bee6b4ccdc44595d5af11d5385f48059ab79235636d7938b9de07fb5118ea0b6",
-  "notes": "Podpowiedź kolejnego kroku: najpierw Podgląd zmian, potem Synchronizuj."
+  "version": "1.9.4",
+  "downloadURL": "https://github.com/mateuszbierkat/vdj-sync/releases/download/v1.9.4/VDJ-Sync-macOS-1.9.4.zip",
+  "sha256": "dbe333355b8d57dafd92a17041a015f33240535fed2f2933b9416ccc2fe0348b",
+  "notes": "Nowa ikona w stylu macOS — zaokrąglony kafelek, tej samej wielkości co inne ikony w Docku."
 }
