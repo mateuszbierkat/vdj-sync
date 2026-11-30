@@ -1,6 +1,6 @@
 {
-  "version": "1.9.2",
-  "downloadURL": "https://github.com/mateuszbierkat/vdj-sync/releases/download/v1.9.2/VDJ-Sync-macOS-1.9.2.zip",
-  "sha256": "a9f12a9e31c742ccc0dfc233e54b474b91c913e0f6acbb62f84b419c90bc0b47",
-  "notes": "Zgody na dostęp do folderów zostają po aktualizacji (przy przejściu na 1.9.2 trzeba ich udzielić ostatni raz). Pendrive po wysunięciu jest oznaczony jako „Niepodłączony”."
+  "version": "1.9.3",
+  "downloadURL": "https://github.com/mateuszbierkat/vdj-sync/releases/download/v1.9.3/VDJ-Sync-macOS-1.9.3.zip",
+  "sha256": "bee6b4ccdc44595d5af11d5385f48059ab79235636d7938b9de07fb5118ea0b6",
+  "notes": "Podpowiedź kolejnego kroku: najpierw Podgląd zmian, potem Synchronizuj."
 }
