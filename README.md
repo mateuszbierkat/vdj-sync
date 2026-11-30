@@ -12,7 +12,8 @@ Aplikacja na macOS do przenoszenia biblioteki VirtualDJ między dwoma Macami prz
 - Synchronizuje muzykę, bazę VirtualDJ, playlisty i ustawienia.
 - Odtwarza położenie plików na koncie MacBooka Backup i dopasowuje odwołania VirtualDJ przy różnych nazwach kont.
 - Przenosi mapowania kontrolerów i klawiatury oraz definicje urządzeń i pady.
-- Pokazuje podgląd zmian przed synchronizacją, postęp operacji i wynik weryfikacji.
+- Pokazuje podgląd zmian przed synchronizacją z podsumowaniem, postęp operacji i wynik weryfikacji. Podgląd porównuje rozmiar i datę zmiany plików (sekundy); opcjonalnie dokładnie, bajt po bajcie.
+- Sprawdza wolne miejsce na pendrivie i na MacBooku Backup przed kopiowaniem oraz powiadamia o końcu długiej operacji.
 - Po zakończeniu podaje liczbę nowych, zmienionych i przeniesionych do Kosza plików.
 - Przenosi nadmiarowe pliki celu do systemowego Kosza.
 - Podczas podglądu i synchronizacji nie pozwala Macowi zasnąć z bezczynności (zamknięcie klapy nadal go usypia).
