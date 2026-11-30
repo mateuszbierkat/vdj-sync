@@ -1,6 +1,6 @@
 {
-  "version": "1.6.0",
-  "downloadURL": "https://github.com/mateuszbierkat/vdj-sync/releases/download/v1.6.0/VDJ-Sync-macOS-1.6.0.zip",
-  "sha256": "132af36385dc9b65a4f5462d0b9bebe6d404ffcda4432a5f506c66e7eeac44d5",
-  "notes": "Uporządkowane nazwy aplikacji i katalogów na dysku. Dotychczasowy dysk zostanie jednorazowo uporządkowany przy podglądzie na MacBooku A, bez ponownego kopiowania muzyki. Zaktualizuj oba Maci przed synchronizacją."
+  "version": "1.7.0",
+  "downloadURL": "https://github.com/mateuszbierkat/vdj-sync/releases/download/v1.7.0/VDJ-Sync-macOS-1.7.0.zip",
+  "sha256": "1d734c46b7b068b216fb7dd96f5763d49594dbfa6521f5f6b61aac35bd9a2c6e",
+  "notes": "Nowe nazwy: MacBook Main i MacBook Backup. Mac nie zasypia podczas podglądu i synchronizacji. Po aktualizacji macOS może zapytać o zgodę na sterowanie Finderem — zezwól. Zaktualizuj oba Maci."
 }
