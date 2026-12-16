@@ -1,6 +1,6 @@
 {
-  "version": "1.9.5",
-  "downloadURL": "https://github.com/mateuszbierkat/vdj-sync/releases/download/v1.9.5/VDJ-Sync-macOS-1.9.5.zip",
-  "sha256": "28528bf51d6ed732a4aa35549af951620c01ab0d2776dd8e80a1a7ea3c744954",
-  "notes": "Strzałka „Przewiń na dół” w dzienniku — pojawia się po przewinięciu listy zmian do góry."
+  "version": "1.9.6",
+  "downloadURL": "https://github.com/mateuszbierkat/vdj-sync/releases/download/v1.9.6/VDJ-Sync-macOS-1.9.6.zip",
+  "sha256": "16435e03a80f9516f1a54ba38bcdd7ae0f610c45ef490af26ff094ca8b2e754e",
+  "notes": "Wygląd Liquid Glass na macOS 26 — przezroczyste okno, szklane panele, przyciski i przełączniki."
 }
