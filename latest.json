@@ -1,6 +1,6 @@
 {
-  "version": "1.9.6",
-  "downloadURL": "https://github.com/mateuszbierkat/vdj-sync/releases/download/v1.9.6/VDJ-Sync-macOS-1.9.6.zip",
-  "sha256": "16435e03a80f9516f1a54ba38bcdd7ae0f610c45ef490af26ff094ca8b2e754e",
-  "notes": "Wygląd Liquid Glass na macOS 26 — przezroczyste okno, szklane panele, przyciski i przełączniki."
+  "version": "1.9.7",
+  "downloadURL": "https://github.com/mateuszbierkat/vdj-sync/releases/download/v1.9.7/VDJ-Sync-macOS-1.9.7.zip",
+  "sha256": "a40bc75d8b17d8031cafa839611bf8c16fc0634f31c808144263c7995ec4dac3",
+  "notes": "Wyraźne kroki: Podgląd zmian, potem Synchronizuj. Większa lista zmian i porządek w przyciskach."
 }
